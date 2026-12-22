@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 0
           ref: ${{ github.event.inputs.tag || github.ref }}
-      - uses: jdx/mise-action@v5.6.1
+      - uses: jdx/mise-action@v5.6.2
       - run: goreleaser release --clean
         env:
           GOMAXPROCS: ''
